@@ -1,8 +1,6 @@
 ## Hi there 👋
 
-It's Onur. I work at [Hugging Face](https://huggingface.co) 🤗, where my current focus is making [OpenClaw](https://openclaw.ai) 🦞 and other agent harnesses work great with local models.
-
-I am addicted to agents and I have too many side projects. You might get an idea of me if you follow me on [X:onusoz](https://x.com/onusoz) or [Hugging Face: osolmaz](https://huggingface.co/osolmaz).
+It's Onur. I am addicted to agents and I have too many side projects. You might get an idea of me if you follow me on [X:onusoz](https://x.com/onusoz) or [Hugging Face: osolmaz](https://huggingface.co/osolmaz).
 
 
 ### Personal/closed source projects
