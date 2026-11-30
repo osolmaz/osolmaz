@@ -16,16 +16,16 @@ It's Onur. I am addicted to agents and I have too many side projects. You might 
 <!-- sync:projects-oss-maintained:start -->
 - 🦞 [**OpenClaw**](https://github.com/openclaw/openclaw): I'm a maintainer of various features in the biggest personal agent project · ~400k ⭐
 - 📟 [**acpx**](https://github.com/openclaw/acpx): Headless CLI client for statful [ACP](https://agentclientprotocol.com/) sessions · ~3000 ⭐
-- ⚙️ [**pi-workflows**](https://github.com/osolmaz/pi-workflows): Workflow engine, JSON control-flow tool, and live terminal viewer for the Pi coding agent · ~300 ⭐
+- ⚙️ [**pi-workflows**](https://github.com/osolmaz/pi-workflows): Workflow engine, JSON control-flow tool, and live terminal viewer for the Pi coding agent · ~400 ⭐
 - 🎤 [**Manim Voiceover**](https://github.com/manimcommunity/manim-voiceover): Plugin for programmatic voiceovers in [Manim](https://manim.community) videos · ~300 ⭐
 - 🧭 [**ghzinga**](https://github.com/osolmaz/ghzinga): Clickable terminal UI for viewing a GitHub issue or pull request · ~90 ⭐
 - 🏭 [**pi-factory**](https://github.com/osolmaz/pi-factory): Declarative Pi application bundles · ~40 ⭐
+- 🔐 [**unyolo**](https://github.com/osolmaz/unyolo): Gives your agent safe access to your GitHub, Hugging Face, and other accounts · ~30 ⭐
 - 🔨 [**Slophammer**](https://github.com/osolmaz/slophammer): Quality-gate and reference tooling for coding projects · ~20 ⭐
-- 🔐 [**unyolo**](https://github.com/osolmaz/unyolo): Gives your agent safe access to your GitHub, Hugging Face, and other accounts · ~20 ⭐
 - 🧯 [**oomwrap**](https://github.com/osolmaz/oomwrap): Wraps commands that might cause out-of-memory errors and stops them before they freeze your machine · ~20 ⭐
+- 🧩 [**onurpi**](https://github.com/osolmaz/onurpi): Pi coding agent extensions and reproducible configuration · ~10 ⭐
 - 🧰 [**localpi**](https://github.com/osolmaz/localpi): Swiss army knife for running Pi with local inference engines such as llama.cpp, vLLM, SGLang, LM Studio, Ollama, etc. · ~10 ⭐
 - 🔍 [**pi-reviewer**](https://github.com/osolmaz/pi-reviewer): Standalone Pi code review CLI with prioritized findings · ~10 ⭐
-- 🧩 [**onurpi**](https://github.com/osolmaz/onurpi): Pi coding agent extensions and reproducible configuration · ~10 ⭐
 - ✨ [**SimpleDoc**](https://github.com/osolmaz/SimpleDoc): Lightweight standard for organizing Markdown documentation in codebases · ~8 ⭐
 - ⛳️ [**skillflag**](https://github.com/osolmaz/skillflag): Simple CLI flag convention for listing and installing agent skills · ~8 ⭐
 <!-- sync:projects-oss-maintained:end -->
